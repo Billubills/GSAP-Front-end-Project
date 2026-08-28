@@ -17,9 +17,6 @@ html,body{
 
 /* Navbar */
 
-
-
-
 nav{
     display: flex;
     justify-content: space-between;
@@ -340,4 +337,468 @@ nav h1 i{
 }
 .text h4 i{
     font-size: xx-large;
+}
+
+
+
+   /* Responsive Code */
+  
+   /* TABLETS */
+
+@media (max-width: 1024px) {
+
+    /* Navbar */
+    nav{
+        padding: 0 4vw;
+    }
+    nav.part2{
+        gap: 2vw;
+    }
+    nav.part2 button {
+        padding: 8px 12px;
+    }
+
+
+    /* Hero Section */
+    .center {
+        height: auto;
+        min-height: 65vh;
+        align-items: center;
+    }
+
+    .center-left {
+        width: 50%;
+        padding: 4vw;
+    }
+
+    .center-right {
+        width: 50%;
+        padding: 2vw;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .center-left h1 {
+        font-size: 3.5rem;
+    }
+
+    .center-left p {
+        font-size: 1rem;
+    }
+
+    .center-right img {
+        height: auto;
+        width: 90%;
+        margin-left: 0;
+    }
+
+
+   
+    .company-logo {
+        flex-wrap: wrap;
+        gap: 2vw;
+        justify-content: space-around;
+    }
+
+    .company-logo img {
+        width: 12vw;
+        height: auto;
+    }
+
+
+    /* Section 2 */
+    .topText,
+    .middleText {
+        width: 70%;
+    }
+
+    .sec2-cards {
+        gap: 4vw;
+    }
+
+    .sec2-cards .cards {
+        width: 47%;
+        height: 25vw;
+        border-radius: 30px;
+    }
+
+    .cards .left-part,
+    .cards .right-part {
+        padding: 2vw;
+    }
+
+    .cards h2,
+    .left-diag h2,
+    .right-diag h2 {
+        font-size: 28px;
+    }
+
+
+    /* Section 3 */
+    .top-part {
+        height: auto;
+        min-height: 35vh;
+        padding: 3vw;
+    }
+
+    .top-part .left {
+        width: 45%;
+    }
+
+    .left button {
+        width: auto;
+    }
+
+    .right img {
+        width: 25vw;
+        height: auto;
+    }
+
+    .text {
+        padding: 4%;
+    }
+}
+
+   /* MOBILE */
+
+@media (max-width: 768px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    nav {
+        padding: 5vw;
+        margin-top: 0;
+    }
+
+    nav h1 {
+        font-size: 1.5rem;
+    }
+
+    .part2 {
+        gap: 0;
+    }
+
+    .part2 .navelem {
+        display: none;
+    }
+
+    .part2 button {
+        font-size: 0.8rem;
+        padding: 8px 12px;
+    }
+
+    .center {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        display: flex;
+        flex-direction: column;
+        padding: 10vw 5vw;
+    }
+
+    .center-left {
+        width: 100%;
+        height: auto;
+        padding: 0;
+    }
+
+    .center-left h1 {
+        font-size: clamp(2.5rem, 10vw, 4rem);
+        line-height: 1.1;
+    }
+
+    .center-left p {
+        font-size: 1rem;
+        line-height: 1.5;
+        margin: 6vw 0;
+        padding-right: 0;
+    }
+
+    .center-left button {
+        padding: 12px 20px;
+        font-size: 0.9rem;
+    }
+
+    .center-right {
+        width: 100%;
+        height: auto;
+        padding: 8vw 0 0;
+        display: flex;
+        justify-content: center;
+    }
+
+    .center-right img {
+        width: 80%;
+        height: auto;
+        margin-left: 0;
+    }
+
+    .company-logo {
+        padding: 5vw;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 5vw 3vw;
+        justify-items: center;
+    }
+
+    .company-logo img {
+        width: 25vw;
+        height: auto;
+        max-height: 50px;
+        object-fit: contain;
+    }
+
+    .company-logo .notion {
+        width: 22vw;
+        height: auto;
+    }
+
+    .company-logo .netflix {
+        width: 22vw;
+        height: auto;
+    }
+
+    .topText {
+        width: 100%;
+        padding: 0 5vw;
+        margin: 15vw 0 8vw;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4vw;
+    }
+
+    .topText h1 {
+        font-size: 2rem;
+    }
+
+    .topText p {
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+
+    .sec2-cards {
+        width: 100%;
+        height: auto;
+        padding: 0 5vw;
+        display: flex;
+        flex-direction: column;
+        gap: 8vw;
+    }
+
+    .sec2-cards .cards {
+        width: 100%;
+        height: 55vw;
+        min-height: 250px;
+        border-radius: 30px;
+    }
+
+    .cards .left-part,
+    .cards .right-part {
+        width: 55%;
+        padding: 6vw;
+    }
+
+    .cards h2,
+    .left-diag h2,
+    .right-diag h2 {
+        font-size: clamp(1.5rem, 6vw, 2rem);
+        line-height: 1.1;
+    }
+
+    .cards h4 {
+        font-size: 0.9rem;
+    }
+
+    .cards img {
+        width: 45%;
+        height: auto;
+        object-fit: contain;
+        padding: 4vw;
+        margin-top: 0;
+    }
+
+
+    /* =====================
+       SECTION 3
+       ===================== */
+
+    .section3 {
+        margin-top: 15vw;
+    }
+
+    .top-part {
+        width: 90%;
+        height: auto;
+        min-height: 0;
+        margin: 12vw 5%;
+        padding: 8vw;
+        border-radius: 25px;
+        display: flex;
+        flex-direction: column;
+        gap: 8vw;
+    }
+
+    .top-part .left {
+        width: 100%;
+        margin: 0;
+        gap: 6vw;
+    }
+
+    .left h2 {
+        font-size: 1.8rem;
+    }
+
+    .left p {
+        margin-bottom: 0;
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+
+    .left button {
+        width: 100%;
+        padding: 13px 20px;
+    }
+
+    .top-part .right {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .right img {
+        width: 60vw;
+        height: auto;
+    }
+
+
+    .middleText {
+        width: 100%;
+        padding: 0 5vw;
+        margin: 15vw 0 8vw;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4vw;
+    }
+
+    .middleText h1 {
+        width: auto;
+        font-size: 2rem;
+    }
+
+    .middleText p {
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+
+    .bottom-part {
+        width: 90%;
+        margin: 0 5%;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        border-radius: 25px;
+    }
+
+    .text {
+        width: 100%;
+        padding: 8vw;
+    }
+
+    .text p {
+        height: auto;
+        line-height: 1.5;
+        font-size: 1rem;
+    }
+
+    .text h4 {
+        margin-top: 5vw;
+        font-size: 1rem;
+    }
+
+    .text h4 i {
+        font-size: 1.5rem;
+    }
+
+    .line {
+        height: 1px;
+        width: 80%;
+        margin: 0 auto;
+        top: 0;
+    }
+}
+
+/* Small Mobiles */
+
+@media (max-width: 480px) {
+
+    nav h1 {
+        font-size: 1.3rem;
+    }
+
+    .part2 button {
+        font-size: 0.75rem;
+        padding: 7px 10px;
+    }
+
+
+    .center-left h1 {
+        font-size: 2.6rem;
+    }
+
+    .center-left p {
+        font-size: 0.95rem;
+    }
+
+
+    .company-logo {
+        gap: 7vw 2vw;
+    }
+
+    .company-logo img {
+        width: 27vw;
+    }
+
+
+    .sec2-cards .cards {
+        min-height: 230px;
+    }
+
+    .cards .left-part,
+    .cards .right-part {
+        padding: 5vw;
+    }
+
+    .cards h2,
+    .left-diag h2,
+    .right-diag h2 {
+        font-size: 1.4rem;
+    }
+
+
+    .cards img {
+        padding: 3vw;
+    }
+
+
+    .top-part {
+        padding: 7vw;
+    }
+
+    .left h2 {
+        font-size: 1.6rem;
+    }
+
+    .right img {
+        width: 65vw;
+    }
+
+
+    .middleText h1 {
+        font-size: 1.8rem;
+    }
 }
